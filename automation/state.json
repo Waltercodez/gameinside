@@ -1,17 +1,7 @@
 {
-  "date": "2026-11-28",
-  "publishedToday": 2,
+  "date": "2026-11-29",
+  "publishedToday": 0,
   "topics": [
-    {
-      "title": "GTA 6 Players Report Crashes on PS5 With Error CE-108255-1",
-      "url": "https://www.ign.com/articles/gta-6-players-report-crashes-on-ps5-with-error-ce-108255-1",
-      "date": "2026-11-21T23:13:21.921Z"
-    },
-    {
-      "title": "The team behind Ubisoft's 'first playable AI-based R&D project' has been established as its own subsidiary called Motherbrain",
-      "url": "https://www.pcgamer.com/gaming-industry/the-team-behind-ubisofts-first-playable-ai-based-r-and-d-project-has-been-established-as-its-own-subsidiary-called-motherbrain/",
-      "date": "2026-11-21T23:13:34.921Z"
-    },
     {
       "title": "GTA 6 radio DJs and podcast hosts: Every famous voice on GTA 6’s radio",
       "url": "https://www.videogameschronicle.com/guide/gta-6-radio-djs-and-podcast-hosts-every-famous-voice-on-gta-6s-radio/",
@@ -183,5 +173,5 @@
       "date": "2026-11-28T01:58:13.404Z"
     }
   ],
-  "varietyPublishedToday": 1
+  "varietyPublishedToday": 0
 }
