@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-18",
-  "publishedToday": 6,
+  "date": "2026-12-19",
+  "publishedToday": 2,
   "topics": [
     {
       "title": "Grand Theft Auto 6 complete walkthrough hub",
@@ -31,7 +31,17 @@
       "title": "007 First Light Sequel Officially Announced — “The Best Is Yet To Come,” Amazon Says",
       "url": "https://www.gamespot.com/articles/007-first-light-sequel-officially-confirmed/",
       "date": "2026-12-18T21:57:27.466Z"
+    },
+    {
+      "title": "'Competition Keeps You Sharp' — IO Interactive CEO Reacts to GTA 6's Game Awards Sweep",
+      "url": "https://www.ign.com/articles/competition-keeps-you-sharp-io-interactive-ceo-reacts-to-gta-6s-game-awards-sweep",
+      "date": "2026-12-19T01:16:00.849Z"
+    },
+    {
+      "title": "Valve won't let Steam devs set up alternatives to the Next Fest it canceled amid flood of AI slop",
+      "url": "https://www.gamesradar.com/games/valve-says-it-wont-let-steam-devs-set-up-alternatives-to-the-next-fest-it-canceled-as-ai-slop-floods-the-store/",
+      "date": "2026-12-19T01:16:25.942Z"
     }
   ],
-  "varietyPublishedToday": 3
+  "varietyPublishedToday": 1
 }
