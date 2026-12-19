@@ -1,6 +1,18 @@
 {
   "items": [
     {
+      "_id": "auto-1797631046218-b4era",
+      "title": "007 First Light krijgt vervolg, bevestigt IO",
+      "url": "https://gameinside.nl/artikel/007-first-light-vervolg-aangekondigd-io-interactive",
+      "x": "IO Interactive bevestigt het officieel - 007 First Light krijgt een vervolg. Details volgen nog, maar dit gaat groots worden."
+    },
+    {
+      "_id": "auto-1797642983745-amenz",
+      "title": "Valve blokkeert alternatieven voor geschrapte Next Fest",
+      "url": "https://gameinside.nl/artikel/valve-blokkeert-alternatieven-next-fest-ai-slop",
+      "x": "Valve gooit roet in het eten - ontwikkelaars mogen geen eigen Next Fest-alternatief starten na de annulering. Wat is hier aan de hand?"
+    },
+    {
       "_id": "auto-1797617176083-akomt",
       "title": "Zelda-film krijgt eigen Nintendo Direct met trailer",
       "url": "https://gameinside.nl/artikel/zelda-film-nintendo-direct-eerste-trailer",
@@ -1807,5 +1819,5 @@
       "x": "Xbox Cloud Gaming gaat tijdslimieten invoeren - Game Pass-abonnees kunnen straks extra speeltijd bijkopen. Wat betekent dit voor jouw gaminggewoonten?"
     }
   ],
-  "lastRun": "2026-12-18T01:33:22.037Z"
+  "lastRun": "2026-12-19T01:25:22.041Z"
 }
