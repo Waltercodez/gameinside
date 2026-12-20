@@ -1,6 +1,18 @@
 {
   "items": [
     {
+      "_id": "auto-1797742586949-camb1",
+      "title": "Pokémon Unite stopt definitief op 22 maart 2027",
+      "url": "https://gameinside.nl/artikel/pokemon-unite-stopt-definitief-maart-2027",
+      "x": "Pokémon Unite sluit de deuren - op 22 maart 2027 gaat de gratis MOBA definitief offline op alle platforms. Tijd om afscheid te nemen van je favoriete MOBA-strategie."
+    },
+    {
+      "_id": "auto-1797742617281-ywq9m",
+      "title": "PlayStation-hacks: 'dit is een inside job'",
+      "url": "https://gameinside.nl/artikel/playstation-social-engineering-schandaal-inside-job",
+      "x": "Sony onderzoekt mogelijk een inside job achter de grote PS5-account hacks. Dit wordt steeds ernstiger - wat weten we tot nu toe?"
+    },
+    {
       "_id": "auto-1797682892162-1hwsn",
       "title": "God of War Laufey populairste PS5-game van 2027",
       "url": "https://gameinside.nl/artikel/god-of-war-laufey-meest-voorbestelde-ps5-game-2027",
@@ -1837,5 +1849,5 @@
       "x": "Xbox Cloud Gaming gaat tijdslimieten invoeren - Game Pass-abonnees kunnen straks extra speeltijd bijkopen. Wat betekent dit voor jouw gaminggewoonten?"
     }
   ],
-  "lastRun": "2026-12-19T01:25:22.041Z"
+  "lastRun": "2026-12-20T05:19:33.598Z"
 }
