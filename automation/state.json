@@ -1,17 +1,7 @@
 {
   "date": "2026-12-25",
-  "publishedToday": 4,
+  "publishedToday": 6,
   "topics": [
-    {
-      "title": "Grand Theft Auto 6 complete walkthrough hub",
-      "url": "https://www.videogameschronicle.com/guide/grand-theft-auto-6-complete-walkthrough-hub/",
-      "date": "2026-12-18T12:40:39.726Z"
-    },
-    {
-      "title": "Fortnite Abruptly Cancels Planned Palworld Collaboration: ‘We Messed Something Up’",
-      "url": "https://kotaku.com/epic-fortnite-cancels-planned-palworld-collaboration-we-messed-something-up-2001010459",
-      "date": "2026-12-18T12:41:06.190Z"
-    },
     {
       "title": "GTA 6 Exploit Lets Players Register Tanks, Boats, and More",
       "url": "https://www.polygon.com/gta-6-hidden-exploit-register-tanks-boats/",
@@ -296,7 +286,17 @@
       "title": "Bloodborne 2 Is Never Happening But An Alternative Officially Releases Next Month",
       "url": "https://www.polygon.com/prison-of-husks-fyi/",
       "date": "2026-12-25T10:27:05.355Z"
+    },
+    {
+      "title": "Can Jason & Lucia Cheat On Each Other in GTA 6?",
+      "url": "https://insider-gaming.com/jason-lucia-cheat-gta-6/",
+      "date": "2026-12-25T17:43:07.414Z"
+    },
+    {
+      "title": "The Witcher 3 Songs of the Past looks set to be one of the most impressive DLCs in recent memory",
+      "url": "https://www.videogameschronicle.com/features/the-witcher-3-songs-of-the-past-looks-set-to-be-one-of-the-most-impressive-dlcs-in-recent-memory/",
+      "date": "2026-12-25T17:43:33.120Z"
     }
   ],
-  "varietyPublishedToday": 2
+  "varietyPublishedToday": 3
 }
