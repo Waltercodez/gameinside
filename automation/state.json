@@ -1,17 +1,7 @@
 {
   "date": "2026-12-26",
-  "publishedToday": 2,
+  "publishedToday": 4,
   "topics": [
-    {
-      "title": "GTA 6′s Rubber-Banding Problem Has Ruined Racing For Me",
-      "url": "https://kotaku.com/gta-6s-rubber-banding-problem-has-ruined-racing-for-me-2001010852",
-      "date": "2026-12-19T06:17:06.811Z"
-    },
-    {
-      "title": "Xbox Reveals A Halo Movie And Warcraft TV Show Are Officially On The Way",
-      "url": "https://kotaku.com/xbox-reveals-a-halo-movie-and-warcraft-tv-show-are-officially-on-the-way-2001010879",
-      "date": "2026-12-19T06:17:36.676Z"
-    },
     {
       "title": "God of War Laufey Is Estimated To Be The #1 Most Pre-Ordered PlayStation 5 Game Of 2027, Despite Vocal Online Criticism",
       "url": "https://wccftech.com/god-of-war-laufey-1-most-pre-ordered-playstation-5-2027/",
@@ -286,7 +276,17 @@
       "title": "As Nintendo enters its Disney era with off- and on-platform success, the Switch 2's third year could be its biggest yet",
       "url": "https://www.gamesradar.com/games/as-nintendo-enters-its-disney-era-with-off-and-on-platform-success-the-switch-2s-third-year-could-be-its-biggest-yet/",
       "date": "2026-12-26T02:58:39.414Z"
+    },
+    {
+      "title": "Escape from Tarkov 1.4 Update—Full Patch Notes and New Features",
+      "url": "https://insider-gaming.com/escape-from-tarkov-1-4-untar-control-update-patch-notes/",
+      "date": "2026-12-26T09:54:03.758Z"
+    },
+    {
+      "title": "Escape from Tarkov: Arena’s Huge 0.7 Update Adds Two New Locations",
+      "url": "https://insider-gaming.com/escape-from-tarkov-arenas-huge-0-7-update-adds-two-new-locations/",
+      "date": "2026-12-26T09:54:20.466Z"
     }
   ],
-  "varietyPublishedToday": 1
+  "varietyPublishedToday": 3
 }
