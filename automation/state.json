@@ -1,22 +1,7 @@
 {
-  "date": "2026-12-26",
-  "publishedToday": 8,
+  "date": "2026-12-27",
+  "publishedToday": 2,
   "topics": [
-    {
-      "title": "Newly Discovered GTA 6 Glitch Lets You Keep And Customize The Tank",
-      "url": "https://kotaku.com/newly-discovered-gta-6-glitch-lets-you-keep-and-customize-the-tank-2001011124",
-      "date": "2026-12-19T21:14:50.079Z"
-    },
-    {
-      "title": "XBOX and Skydance are making a Halo movie, plus a Warcraft TV series with big-name producers",
-      "url": "https://www.destructoid.com/warcraft-and-halo-are-getting-a-show-and-a-movie/",
-      "date": "2026-12-19T21:15:00.795Z"
-    },
-    {
-      "title": "Red Dead Redemption Fan Spends Three Years Remastering Rockstar’s Classic, Adding Volumetric Clouds, Smarter NPCs, Improved Graphics, And More",
-      "url": "https://wccftech.com/red-dead-redemption-fan-spends-three-years-remastering-rockstars-classic-adding-volumetric-clouds-smarter-npcs-improved-graphics-and-more/",
-      "date": "2026-12-19T23:53:01.453Z"
-    },
     {
       "title": "Pokémon Free-To-Play Game Officially Shutting Down in 2027",
       "url": "https://www.polygon.com/pokemon-unite-shutting-down-2027/",
@@ -286,7 +271,17 @@
       "title": "What to Expect From Nintendo in 2027",
       "url": "https://www.ign.com/articles/what-to-expect-from-nintendo-in-2027",
       "date": "2026-12-26T20:51:39.977Z"
+    },
+    {
+      "title": "Every Snapmatic Animal Location In GTA 6—Hunting Legendary Animals",
+      "url": "https://insider-gaming.com/every-snapmatic-animal-location-gta-6-hunting-legendary-animals/",
+      "date": "2026-12-27T00:43:17.594Z"
+    },
+    {
+      "title": "007 First Light Underwent A Major Late-Development Overhaul After Disappointing Feedback",
+      "url": "https://www.polygon.com/007-first-light-development-overhaul/",
+      "date": "2026-12-27T00:43:42.591Z"
     }
   ],
-  "varietyPublishedToday": 3
+  "varietyPublishedToday": 1
 }
