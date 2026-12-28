@@ -1,17 +1,7 @@
 {
-  "date": "2026-12-27",
-  "publishedToday": 10,
+  "date": "2026-12-28",
+  "publishedToday": 2,
   "topics": [
-    {
-      "title": "Ubisoft Cuts Huge Sum From Rainbow Six Esports Budget",
-      "url": "https://insider-gaming.com/ubisoft-cut-rainbow-six-budget-millions/",
-      "date": "2026-12-21T05:35:14.884Z"
-    },
-    {
-      "title": "Lady Gaga Won’t Sing in The Witcher 4, Director Confirms",
-      "url": "https://insider-gaming.com/cd-projekt-red-lady-gaga-wont-sing-the-witcher-4/",
-      "date": "2026-12-21T05:35:37.892Z"
-    },
     {
       "title": "Should you save Deputy Fitzroy in GTA 6?",
       "url": "https://www.polygon.com/gta-6-deputy-fitzroy-save-should-you-protective-custody/",
@@ -271,7 +261,17 @@
       "title": "Rumour: Naughty Dog's Intergalactic PS5 Release Date Narrowed Down",
       "url": "https://www.pushsquare.com/news/2026/12/rumour-naughty-dogs-intergalactic-ps5-release-date-narrowed-down",
       "date": "2026-12-27T23:50:11.041Z"
+    },
+    {
+      "title": "Emergency Doctors Say They Want Violent Hospital Missions Removed From GTA 6 in Letter to Rockstar",
+      "url": "https://www.ign.com/articles/emergency-doctors-say-they-want-violent-hospital-missions-removed-from-gta-6-in-letter-to-rockstar",
+      "date": "2026-12-28T06:22:39.419Z"
+    },
+    {
+      "title": "Achtergrond - Steam wil dat gamemakers onthullen of ze AI gebruiken, maar boekt weinig succes",
+      "url": "https://tweakers.net/reviews/15732/steam-wil-dat-gamemakers-onthullen-of-ze-ai-gebruiken-maar-boekt-weinig-succes.html",
+      "date": "2026-12-28T06:23:07.487Z"
     }
   ],
-  "varietyPublishedToday": 3
+  "varietyPublishedToday": 1
 }
