@@ -1,17 +1,7 @@
 {
   "date": "2026-12-29",
-  "publishedToday": 4,
+  "publishedToday": 6,
   "topics": [
-    {
-      "title": "The GTA 6 Spoiler Interview Pt. 2: Rockstar explains GTA 6’s ending, GTA 4 influences, and more",
-      "url": "https://www.videogameschronicle.com/features/rockstar-explains-gta-6-ending/",
-      "date": "2026-12-22T11:32:44.181Z"
-    },
-    {
-      "title": "Xbox Live Servers Are Going Down Across Console, PC & Mobile",
-      "url": "https://www.purexbox.com/news/2026/12/xbox-live-servers-are-going-down-across-console-pc-and-mobile",
-      "date": "2026-12-22T11:33:15.261Z"
-    },
     {
       "title": "On the Heels of GTA 6, Fable Picked the Perfect Moment To Return",
       "url": "https://www.ign.com/articles/on-the-heels-of-gta-6-fable-picked-the-perfect-moment-to-return",
@@ -271,7 +261,17 @@
       "title": "Slime Rancher 2 Launches For Switch 2 Early Next Month, Includes Nintendo-Exclusive In-Game Toy",
       "url": "https://www.nintendolife.com/news/2026/12/slime-rancher-2-launches-for-switch-2-early-next-month-includes-nintendo-exclusive-in-game-toy",
       "date": "2026-12-29T09:30:56.836Z"
+    },
+    {
+      "title": "An Unexpected 'GTA 6' Character Can't Seem To Stay Out Of The Headlines",
+      "url": "https://www.polygon.com/gta-6-boobie-mike-forbs-actor-threats-george-anthony-richardson-lawsuit/",
+      "date": "2026-12-29T17:58:12.985Z"
+    },
+    {
+      "title": "Warhammer 40,000: Dark Heresy Slips From January 28 to February 25, Giving Owlcat More Time to Polish the cRPG But Placing It in a Busy Month",
+      "url": "https://wccftech.com/warhammer-40000-dark-heresy-delayed-february-25-2027/",
+      "date": "2026-12-29T17:58:42.466Z"
     }
   ],
-  "varietyPublishedToday": 2
+  "varietyPublishedToday": 3
 }
