@@ -1,17 +1,7 @@
 {
-  "date": "2026-12-29",
-  "publishedToday": 8,
+  "date": "2026-12-30",
+  "publishedToday": 2,
   "topics": [
-    {
-      "title": "Rockstar Reveals It Tried to Have GTA 6's Endgame Extend Past the Final Mission, but It Wasn't Working",
-      "url": "https://www.ign.com/articles/rockstar-reveals-it-tried-to-have-gta-6s-endgame-extend-past-the-final-mission-but-it-wasnt-working",
-      "date": "2026-12-23T00:27:44.590Z"
-    },
-    {
-      "title": "Legend of Zelda movie gets a proper trailer, cast reveals, and Nintendo's Miyamoto pays tribute to actor Sam Neill",
-      "url": "https://www.eurogamer.net/legend-of-zelda-movie-trailer-nintendo-direct-sam-neill",
-      "date": "2026-12-23T00:28:38.672Z"
-    },
     {
       "title": "Rockstar Explains Why It Brought Back THAT Character in GTA 6's Story",
       "url": "https://www.ign.com/articles/rockstar-explains-why-it-brought-back-that-character-in-gta-6s-story",
@@ -271,7 +261,17 @@
       "title": "The 15 Best Gaming Surprises In 2026",
       "url": "https://kotaku.com/the-15-best-gaming-surprises-in-2026-2001013086",
       "date": "2026-12-29T23:34:39.788Z"
+    },
+    {
+      "title": "YouTuber Any Austin Responds To Criticism For Vibe-Coding App Used In GTA 6 Video",
+      "url": "https://kotaku.com/youtuber-any-austin-responds-to-criticism-for-vibe-coding-app-used-in-gta-6-video-2001014458",
+      "date": "2026-12-30T06:18:04.680Z"
+    },
+    {
+      "title": "Gears of War: Judgment Finally Runs Natively on PC Thanks to Modder OverkillLabs, Who Added Path Tracing, Frame Generation, HDR, Ultrawide Support and Much More",
+      "url": "https://wccftech.com/gears-of-war-judgment-native-pc-port-path-tracing-frame-generation/",
+      "date": "2026-12-30T06:18:34.755Z"
     }
   ],
-  "varietyPublishedToday": 3
+  "varietyPublishedToday": 1
 }
