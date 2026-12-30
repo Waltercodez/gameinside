@@ -1,27 +1,7 @@
 {
   "date": "2026-12-30",
-  "publishedToday": 2,
+  "publishedToday": 4,
   "topics": [
-    {
-      "title": "Rockstar Explains Why It Brought Back THAT Character in GTA 6's Story",
-      "url": "https://www.ign.com/articles/rockstar-explains-why-it-brought-back-that-character-in-gta-6s-story",
-      "date": "2026-12-23T07:13:11.592Z"
-    },
-    {
-      "title": "PlatinumGames suspends development on Project G.G.",
-      "url": "https://www.gematsu.com/2026/12/platinumgames-pauses-development-on-project-gg",
-      "date": "2026-12-23T07:13:33.229Z"
-    },
-    {
-      "title": "All tattoo magazine locations in GTA 6",
-      "url": "https://www.polygon.com/gta-6-tattoo-magazine-locations-where-to-find/",
-      "date": "2026-12-23T14:53:12.569Z"
-    },
-    {
-      "title": "Hollow Knight: Silksong - Steelslayer Announced, New Free DLC Coming 2027",
-      "url": "https://www.pushsquare.com/news/2026/12/hollow-knight-silksong-steelslayer-announced-new-free-dlc-coming-2027",
-      "date": "2026-12-23T14:53:44.254Z"
-    },
     {
       "title": "Game devs can't get over the NPCs in GTA 6: \"Like actual people you meet on the streets of a city\"",
       "url": "https://www.gamesradar.com/games/grand-theft-auto/game-devs-cant-get-over-the-npcs-in-gta-6-these-feel-like-actual-people-you-meet-on-the-streets-of-a-city-and-thats-remarkable/",
@@ -271,7 +251,17 @@
       "title": "Gears of War: Judgment Finally Runs Natively on PC Thanks to Modder OverkillLabs, Who Added Path Tracing, Frame Generation, HDR, Ultrawide Support and Much More",
       "url": "https://wccftech.com/gears-of-war-judgment-native-pc-port-path-tracing-frame-generation/",
       "date": "2026-12-30T06:18:34.755Z"
+    },
+    {
+      "title": "GTA 6 Fans Believe Rockstar Quietly Made It Harder to Maintain Relationship Level in a Recent Patch",
+      "url": "https://www.ign.com/articles/relationship-level-patch-gta-6",
+      "date": "2026-12-30T15:04:56.472Z"
+    },
+    {
+      "title": "Xbox Ends 2026 with More Changes, More Drama, and Still No Plan",
+      "url": "https://www.polygon.com/xbox-2026-year-in-review/",
+      "date": "2026-12-30T15:05:28.559Z"
     }
   ],
-  "varietyPublishedToday": 1
+  "varietyPublishedToday": 2
 }
