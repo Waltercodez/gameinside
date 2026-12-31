@@ -104,7 +104,7 @@ export const articleSchema = defineType({
                     type: 'url',
                     title: 'URL',
                     validation: (Rule) =>
-                      Rule.uri({ scheme: ['http', 'https', 'mailto', 'tel'] }),
+                      Rule.uri({ scheme: ['http', 'https', 'mailto', 'tel'], allowRelative: true }),
                   },
                   {
                     name: 'blank',
