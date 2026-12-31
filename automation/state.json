@@ -1,17 +1,7 @@
 {
   "date": "2026-12-31",
-  "publishedToday": 4,
+  "publishedToday": 6,
   "topics": [
-    {
-      "title": "All GTA 6 Permanent Stat Boosts For Health, Focus & Stamina—Every Location",
-      "url": "https://insider-gaming.com/gta-6-permanent-stat-boost/",
-      "date": "2026-12-24T16:28:30.359Z"
-    },
-    {
-      "title": "The Simpsons Hit & Run is finally coming back, but what kind of remake are we getting?",
-      "url": "https://www.videogameschronicle.com/features/the-simpsons-hit-run-remake/",
-      "date": "2026-12-24T16:28:58.090Z"
-    },
     {
       "title": "Of all the GTA 6 details, throwing dog poop at NPCs is one Rockstar boss Rob Nelson's favorites",
       "url": "https://www.gamesradar.com/games/grand-theft-auto/despite-all-of-gta-6s-details-throwing-dog-poop-at-npcs-is-one-rockstar-boss-rob-nelsons-favorites/",
@@ -261,7 +251,17 @@
       "title": "inFAMOUS Unofficial Native PC Port Reportedly Hits Up to 278 FPS at 1080p on an RTX 2070 Super and Supports DLSS, FSR and Much More",
       "url": "https://wccftech.com/infamous-native-pc-port-278-fps-dlss-fsr/",
       "date": "2026-12-31T10:49:41.326Z"
+    },
+    {
+      "title": "Why GTA 6 Players Believe Rockstar Will Soon Add an Options Toggle to Reduce the Vignette Effect",
+      "url": "https://www.ign.com/articles/toggle-reduce-gta-6-vignette-effect",
+      "date": "2026-12-31T18:42:48.096Z"
+    },
+    {
+      "title": "Russia declares Metro developer 4A Games \"undesirable\" weeks before Metro 2039's release",
+      "url": "https://www.eurogamer.net/metro-2039-4a-games-russia-undesirable-organisation",
+      "date": "2026-12-31T18:43:15.653Z"
     }
   ],
-  "varietyPublishedToday": 2
+  "varietyPublishedToday": 3
 }
