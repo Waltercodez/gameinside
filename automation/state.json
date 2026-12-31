@@ -1,17 +1,7 @@
 {
   "date": "2026-12-31",
-  "publishedToday": 2,
+  "publishedToday": 4,
   "topics": [
-    {
-      "title": "GTA 6’s most unlikely rival didn’t even exist when it challenged Rockstar",
-      "url": "https://www.polygon.com/volvys-adventure-reslimed-gta-6-gag-devolver-digital/",
-      "date": "2026-12-24T08:49:13.611Z"
-    },
-    {
-      "title": "THQ Nordic Is Releasing Two More SpongeBob SquarePants Games On Switch 2",
-      "url": "https://www.nintendolife.com/news/2026/12/thq-nordic-is-releasing-two-more-spongebob-squarepants-games-on-switch-2",
-      "date": "2026-12-24T08:49:40.945Z"
-    },
     {
       "title": "All GTA 6 Permanent Stat Boosts For Health, Focus & Stamina—Every Location",
       "url": "https://insider-gaming.com/gta-6-permanent-stat-boost/",
@@ -261,7 +251,17 @@
       "title": "Ghost of Yotei Legends Getting Standalone PS5 Release for PS Plus",
       "url": "https://www.pushsquare.com/news/2026/12/ghost-of-yotei-legends-getting-standalone-ps5-release-for-ps-plus",
       "date": "2026-12-31T02:40:20.398Z"
+    },
+    {
+      "title": "We cannot allow Grand Theft Auto 6 to be the last game of its kind",
+      "url": "https://www.eurogamer.net/gta-6-game-of-the-year-cannot-be-last-game-of-its-kind",
+      "date": "2026-12-31T10:49:17.293Z"
+    },
+    {
+      "title": "inFAMOUS Unofficial Native PC Port Reportedly Hits Up to 278 FPS at 1080p on an RTX 2070 Super and Supports DLSS, FSR and Much More",
+      "url": "https://wccftech.com/infamous-native-pc-port-278-fps-dlss-fsr/",
+      "date": "2026-12-31T10:49:41.326Z"
     }
   ],
-  "varietyPublishedToday": 1
+  "varietyPublishedToday": 2
 }
