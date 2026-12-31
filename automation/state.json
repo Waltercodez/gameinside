@@ -1,17 +1,7 @@
 {
-  "date": "2026-12-30",
-  "publishedToday": 6,
+  "date": "2026-12-31",
+  "publishedToday": 2,
   "topics": [
-    {
-      "title": "GTA 6's Lucia Actress Stars in New Travis Scott Music Video",
-      "url": "https://www.pushsquare.com/news/2026/12/gta-6s-lucia-actress-stars-in-new-travis-scott-music-video",
-      "date": "2026-12-24T01:26:45.231Z"
-    },
-    {
-      "title": "Hollow Knight: Silksong's second free expansion, Steelslayer, is coming next year with \"new lethal boss fights, new tools,\" and much more",
-      "url": "https://www.eurogamer.net/hollow-knight-silksong-second-expansion-steelslayer",
-      "date": "2026-12-24T01:27:10.419Z"
-    },
     {
       "title": "GTA 6’s most unlikely rival didn’t even exist when it challenged Rockstar",
       "url": "https://www.polygon.com/volvys-adventure-reslimed-gta-6-gag-devolver-digital/",
@@ -261,7 +251,17 @@
       "title": "PlayStation Plus Monthly Games for January: Ghost of Yōtei Legends, Kena: Bridge of Spirits, Party Animals, Tails of Iron 2: Whiskers of Winter",
       "url": "https://blog.playstation.com/2026/12/30/playstation-plus-monthly-games-for-january-ghost-of-yotei-legends-kena-bridge-of-spirits-party-animals-tails-of-iron-2-whiskers-of-winter/",
       "date": "2026-12-30T21:20:50.109Z"
+    },
+    {
+      "title": "Ex-Rockstar dev didn't feel \"any pressure\" with GTA 4 because 3 had already been so successful",
+      "url": "https://www.gamesradar.com/games/grand-theft-auto/ex-rockstar-dev-didnt-feel-any-pressure-with-gta-4-because-the-studio-had-already-made-a-successful-game-with-3-if-you-already-got-two-gold-medals-at-the-olympics-the-third-one-is-less-important/",
+      "date": "2026-12-31T02:39:58.226Z"
+    },
+    {
+      "title": "Ghost of Yotei Legends Getting Standalone PS5 Release for PS Plus",
+      "url": "https://www.pushsquare.com/news/2026/12/ghost-of-yotei-legends-getting-standalone-ps5-release-for-ps-plus",
+      "date": "2026-12-31T02:40:20.398Z"
     }
   ],
-  "varietyPublishedToday": 3
+  "varietyPublishedToday": 1
 }
