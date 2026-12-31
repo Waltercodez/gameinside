@@ -32,7 +32,8 @@ export default function ImageWithFallback({
 }: Props) {
   const [failed, setFailed] = useState(false);
 
-  if (failed) {
+  // Artikelen zonder foto hebben src '': toon dan ook het vervangende vlak.
+  if (failed || !src) {
     const gradient = (category && gradients[category]) ?? 'linear-gradient(135deg, #161b22 0%, #0d1117 100%)';
     const label = (category && labels[category]) ?? '';
     return (
