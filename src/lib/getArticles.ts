@@ -40,7 +40,7 @@ export async function getMostRead(): Promise<Article[]> {
 export async function getRelatedArticles(article: Article, count = 3): Promise<Article[]> {
   const all = await getAllArticles();
   return all
-    .filter((a) => a.id !== article.id && a.category === article.category)
+    .filter((a) => a.slug !== article.slug && a.category === article.category)
     .slice(0, count);
 }
 

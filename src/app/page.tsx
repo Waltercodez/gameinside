@@ -15,8 +15,8 @@ import {
   getMostRead,
 } from '@/lib/getArticles';
 
-// Revalidate every 60 seconds so new Sanity articles appear without a full rebuild
-export const revalidate = 60;
+// Hooguit elk kwartier opnieuw opbouwen. Op 60 seconden ging Vercel over zijn limiet.
+export const revalidate = 900;
 
 // ── Homepage metadata ──────────────────────────────────────────────────────
 export const metadata: Metadata = {

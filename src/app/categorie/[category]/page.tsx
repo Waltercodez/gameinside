@@ -14,8 +14,8 @@ import {
   buildBreadcrumbJsonLd,
 } from '@/lib/seo';
 
-// Revalidate every 60 seconds so newly published Sanity articles appear
-export const revalidate = 60;
+// Hooguit elk kwartier opnieuw opbouwen. Op 60 seconden ging Vercel over zijn limiet.
+export const revalidate = 900;
 
 interface Props { params: Promise<{ category: string }> }
 
@@ -152,7 +152,7 @@ export default async function CategoryPage({ params }: Props) {
               </p>
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-5">
                 {categoryArticles.map((article) => (
-                  <ArticleCard key={article.id} article={article} />
+                  <ArticleCard key={article.slug} article={article} />
                 ))}
               </div>
             </>

@@ -17,14 +17,14 @@ interface SanityRawArticle {
   readTime?: number;
 }
 
-// GROQ query — fetches all published articles, newest first
+// Overzicht van alle artikelen, nieuwste eerst. Bewust zonder content: dat scheelt
+// 1,85 MB tegen 0,19 MB per keer, en geen enkele lijst toont de volledige tekst.
 const ARTICLES_QUERY = `
   *[_type == "article" && defined(slug.current)] | order(publishedAt desc) {
     _id,
     "slug": slug.current,
     title,
     excerpt,
-    content,
     "mainImage": coalesce(imageUrl, mainImage.asset->url),
     category,
     author,
@@ -78,6 +78,8 @@ export async function fetchSanityArticles(): Promise<Article[]> {
     const raw: SanityRawArticle[] = await sanityClient.fetch(ARTICLES_QUERY);
     return (raw ?? []).map(mapToArticle);
   } catch (err) {
+    // Een statische build mag nooit half gevuld live gaan: dan liever stoppen.
+    if (process.env.STATIC_EXPORT === '1') throw err;
     console.error('[Sanity] Failed to fetch articles:', err);
     return [];
   }
@@ -90,6 +92,7 @@ export async function fetchSanityArticleBySlug(slug: string): Promise<Article | 
     if (!raw) return null;
     return mapToArticle(raw, 0);
   } catch (err) {
+    if (process.env.STATIC_EXPORT === '1') throw err;
     console.error('[Sanity] Failed to fetch article by slug:', err);
     return null;
   }

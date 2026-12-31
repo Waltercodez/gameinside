@@ -67,7 +67,7 @@ export default function LatestNews({ articles }: { articles: Article[] }) {
       </div>
       <div>
         {articles.map((article, i) => (
-          <LatestNewsItem key={article.id} article={article} index={i} />
+          <LatestNewsItem key={article.slug} article={article} index={i} />
         ))}
       </div>
     </div>

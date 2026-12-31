@@ -23,8 +23,8 @@ import {
   buildBreadcrumbJsonLd,
 } from '@/lib/seo';
 
-// Revalidate every 60 seconds so updated Sanity articles are reflected quickly
-export const revalidate = 60;
+// Een artikel verandert zelden, dus hooguit een keer per dag opnieuw opbouwen.
+export const revalidate = 86400;
 
 interface Props { params: Promise<{ slug: string }> }
 
@@ -366,7 +366,7 @@ export default async function ArticlePage({ params }: Props) {
             </h2>
           </div>
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
-            {related.map((a) => <ArticleCard key={a.id} article={a} />)}
+            {related.map((a) => <ArticleCard key={a.slug} article={a} />)}
           </div>
         </section>
       )}

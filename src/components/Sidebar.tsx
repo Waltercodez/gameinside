@@ -22,7 +22,7 @@ export default function Sidebar({ mostRead }: SidebarProps) {
           {mostRead.map((article, i) => {
             return (
               <Link
-                key={article.id}
+                key={article.slug}
                 href={`/artikel/${article.slug}`}
                 className="group flex gap-3 p-3.5 hover:bg-[#161b22]/80 transition-colors"
               >
