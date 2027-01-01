@@ -1,17 +1,7 @@
 {
   "date": "2027-01-01",
-  "publishedToday": 4,
+  "publishedToday": 6,
   "topics": [
-    {
-      "title": "Round-up - In de schaduw van GTA VI: Dawn of War IV, Rayman en Wing Commander III",
-      "url": "https://tweakers.net/reviews/15762/in-de-schaduw-van-gta-vi-dawn-of-war-iv-rayman-en-wing-commander-iii.html",
-      "date": "2026-12-25T10:26:32.288Z"
-    },
-    {
-      "title": "Bloodborne 2 Is Never Happening But An Alternative Officially Releases Next Month",
-      "url": "https://www.polygon.com/prison-of-husks-fyi/",
-      "date": "2026-12-25T10:27:05.355Z"
-    },
     {
       "title": "Can Jason & Lucia Cheat On Each Other in GTA 6?",
       "url": "https://insider-gaming.com/jason-lucia-cheat-gta-6/",
@@ -261,6 +251,16 @@
       "title": "Happy New Year!",
       "url": "https://www.purexbox.com/news/2027/01/happy-new-year",
       "date": "2027-01-01T08:15:16.154Z"
+    },
+    {
+      "title": "Game of the Year: #1 - GTA 6 Is the Game of the Generation",
+      "url": "https://www.pushsquare.com/features/game-of-the-year-1-gta-6-is-the-game-of-the-generation",
+      "date": "2027-01-01T16:42:39.356Z"
+    },
+    {
+      "title": "Metro 2039 Dev Labeled ‘Undesirable’ by Russian Government a Month From Launch",
+      "url": "https://insider-gaming.com/metro-2039-devs-undesirable-russian-government/",
+      "date": "2027-01-01T16:42:48.388Z"
     }
   ],
   "varietyPublishedToday": 3
