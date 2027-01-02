@@ -1,27 +1,7 @@
 {
-  "date": "2027-01-01",
-  "publishedToday": 8,
+  "date": "2027-01-02",
+  "publishedToday": 2,
   "topics": [
-    {
-      "title": "All GTA 6 Chapters Ranked From Worst To Best",
-      "url": "https://insider-gaming.com/gta-6-chapters-ranked/",
-      "date": "2026-12-25T22:51:29.035Z"
-    },
-    {
-      "title": "All Games Added To XBOX Game Pass In 2026",
-      "url": "https://insider-gaming.com/all-games-added-to-xbox-game-pass-in-2026/",
-      "date": "2026-12-25T22:51:38.078Z"
-    },
-    {
-      "title": "Grand Theft Auto VI’s Unofficial PC Port VIPT Gets Path Tracing with Ray Reconstruction, Improving Lighting in the Already Stunning Vice City (But Dropping 40% Performance)",
-      "url": "https://wccftech.com/grand-theft-auto-vi-vipt-unofficial-pc-port-path-tracing/",
-      "date": "2026-12-26T02:58:03.377Z"
-    },
-    {
-      "title": "As Nintendo enters its Disney era with off- and on-platform success, the Switch 2's third year could be its biggest yet",
-      "url": "https://www.gamesradar.com/games/as-nintendo-enters-its-disney-era-with-off-and-on-platform-success-the-switch-2s-third-year-could-be-its-biggest-yet/",
-      "date": "2026-12-26T02:58:39.414Z"
-    },
     {
       "title": "Escape from Tarkov 1.4 Update—Full Patch Notes and New Features",
       "url": "https://insider-gaming.com/escape-from-tarkov-1-4-untar-control-update-patch-notes/",
@@ -261,7 +241,17 @@
       "title": "Elder Scrolls Fans Rejoice as Skyblivion Release Date Finally Revealed",
       "url": "https://insider-gaming.com/skyblivion-release-date-revealed-new-video/",
       "date": "2027-01-01T22:44:05.854Z"
+    },
+    {
+      "title": "New Doom Team Game and Wolfenstein 3 Are Officially Coming From Xbox",
+      "url": "https://www.polygon.com/wolfenstein-3-doom-new-xbox-games/",
+      "date": "2027-01-02T03:28:03.240Z"
+    },
+    {
+      "title": "Zelda: Breath of the Wild Officially Saved Nintendo's Franchise",
+      "url": "https://www.polygon.com/legend-of-zelda-breath-of-the-wild-saved-the-series/",
+      "date": "2027-01-02T03:28:32.262Z"
     }
   ],
-  "varietyPublishedToday": 3
+  "varietyPublishedToday": 2
 }
