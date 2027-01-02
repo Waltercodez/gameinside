@@ -1,17 +1,7 @@
 {
   "date": "2027-01-02",
-  "publishedToday": 2,
+  "publishedToday": 4,
   "topics": [
-    {
-      "title": "Escape from Tarkov 1.4 Update—Full Patch Notes and New Features",
-      "url": "https://insider-gaming.com/escape-from-tarkov-1-4-untar-control-update-patch-notes/",
-      "date": "2026-12-26T09:54:03.758Z"
-    },
-    {
-      "title": "Escape from Tarkov: Arena’s Huge 0.7 Update Adds Two New Locations",
-      "url": "https://insider-gaming.com/escape-from-tarkov-arenas-huge-0-7-update-adds-two-new-locations/",
-      "date": "2026-12-26T09:54:20.466Z"
-    },
     {
       "title": "Rockstar Games raises hopes for GTA 6 Online's RP servers after trademarking \"SixM\"",
       "url": "https://www.gamesradar.com/games/grand-theft-auto/rockstar-games-and-take-two-raise-hopes-for-gta-6-onlines-roleplay-servers-after-trademarking-sixm/",
@@ -251,7 +241,17 @@
       "title": "Zelda: Breath of the Wild Officially Saved Nintendo's Franchise",
       "url": "https://www.polygon.com/legend-of-zelda-breath-of-the-wild-saved-the-series/",
       "date": "2027-01-02T03:28:32.262Z"
+    },
+    {
+      "title": "Switch 1 & 2 F2P 'The New Denpa Men' Is Getting An Offline Version",
+      "url": "https://www.nintendolife.com/news/2027/01/switch-1-and-2-f2p-the-new-denpa-men-is-getting-an-offline-version",
+      "date": "2027-01-02T11:27:43.029Z"
+    },
+    {
+      "title": "When the PS5 is costing PC money, when should you consider a gaming PC in 2027 instead?",
+      "url": "https://www.gamesradar.com/hardware/desktop-pc/when-the-ps5-is-costing-pc-money-when-should-you-consider-a-gaming-pc-instead/",
+      "date": "2027-01-02T11:27:56.381Z"
     }
   ],
-  "varietyPublishedToday": 2
+  "varietyPublishedToday": 3
 }
